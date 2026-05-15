@@ -1,0 +1,6 @@
+{
+  "name": "ERP Moderno",
+  "description": "Sistema de gestão ERP com PDV, Gestão de Estoque e Login Seguro integrado com Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

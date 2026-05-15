@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #141414;
+  --color-paper: #E4E3E0;
+  --font-mono: "JetBrains Mono", "Roboto Mono", monospace;
+}
+
+:root {
+  --bg: #F5F5F5;
+  --ink: #141414;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom design classes */
+.italic-small {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 11px;
+}
+
+.serif {
+  font-family: 'Georgia', serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E5E5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D1D1D1;
+}
